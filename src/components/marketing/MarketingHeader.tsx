@@ -24,12 +24,18 @@ export function MarketingHeader() {
             </Link>
           ))}
         </nav>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
           <Link
-            href="/dashboard"
-            className="rounded-lg bg-violet-500 px-4 py-2 text-sm font-medium text-white shadow-[0_8px_30px_rgba(124,92,252,.22)] transition hover:bg-violet-400"
+            href="/login"
+            className="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition hover:text-white sm:px-4"
           >
-            Open workspace
+            Sign in
+          </Link>
+          <Link
+            href="/register"
+            className="rounded-lg bg-violet-700 px-3 py-2 text-sm font-medium text-white shadow-[0_8px_30px_rgba(124,92,252,.22)] transition hover:bg-violet-600 sm:px-4"
+          >
+            Create account
           </Link>
         </div>
       </div>

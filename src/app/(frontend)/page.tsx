@@ -57,7 +57,7 @@ export default function HomePage() {
             <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
               <Link
                 href="/dashboard"
-                className="inline-flex items-center justify-center gap-2 rounded-lg bg-violet-500 px-5 py-3 text-sm font-semibold shadow-[0_12px_40px_rgba(124,92,252,.25)] transition hover:bg-violet-400"
+                className="inline-flex items-center justify-center gap-2 rounded-lg bg-violet-700 px-5 py-3 text-sm font-semibold text-white shadow-[0_12px_40px_rgba(124,92,252,.25)] transition hover:bg-violet-600"
               >
                 Open Workspace <ArrowRight className="size-4" />
               </Link>
@@ -243,7 +243,7 @@ export default function HomePage() {
             </p>
             <Link
               href="/dashboard"
-              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-violet-500 px-5 py-3 text-sm font-semibold hover:bg-violet-400"
+              className="mt-8 inline-flex items-center gap-2 rounded-lg bg-violet-700 px-5 py-3 text-sm font-semibold text-white hover:bg-violet-600"
             >
               Open your workspace <ArrowRight className="size-4" />
             </Link>

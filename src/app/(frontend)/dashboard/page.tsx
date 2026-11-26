@@ -14,7 +14,7 @@ export default function DashboardPage() {
         </div>
         <Link
           href="/onboarding"
-          className="inline-flex items-center justify-center gap-2 rounded-lg bg-violet-500 px-4 py-2.5 text-sm font-medium text-white hover:bg-violet-400"
+          className="inline-flex items-center justify-center gap-2 rounded-lg bg-violet-700 px-4 py-2.5 text-sm font-medium text-white hover:bg-violet-600"
         >
           <Plus className="size-4" /> Create organization
         </Link>

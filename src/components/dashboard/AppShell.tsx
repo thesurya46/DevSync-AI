@@ -7,9 +7,11 @@ import {
   CheckSquare,
   GitBranch,
   LayoutDashboard,
+  LogOut,
   Search,
   Settings,
   Shapes,
+  UserRound,
   UsersRound,
 } from 'lucide-react'
 import { Logo } from '@/components/brand/Logo'
@@ -71,7 +73,20 @@ export function AppShell({ children }: { children: ReactNode }) {
             >
               <Bell className="size-4" />
             </button>
-            <p className="hidden text-xs font-medium text-slate-400 sm:block">Open workspace</p>
+            <Link
+              href="/settings/profile"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/[0.08] px-3 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/[0.05]"
+            >
+              <UserRound className="size-4" />
+              <span className="hidden sm:inline">Profile</span>
+            </Link>
+            <Link
+              href="/signout"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/[0.08] px-3 py-2 text-xs font-medium text-slate-300 transition hover:bg-white/[0.05]"
+            >
+              <LogOut className="size-4" />
+              <span className="hidden sm:inline">Sign out</span>
+            </Link>
           </div>
         </header>
         <main className="p-5 lg:p-8">{children}</main>

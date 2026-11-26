@@ -39,7 +39,7 @@ export default function OnboardingPage() {
             </div>
             <Link
               href="/dashboard"
-              className="mt-7 inline-flex items-center gap-2 rounded-lg bg-violet-500 px-4 py-2.5 text-sm font-medium hover:bg-violet-400"
+              className="mt-7 inline-flex items-center gap-2 rounded-lg bg-violet-700 px-4 py-2.5 text-sm font-medium text-white hover:bg-violet-600"
             >
               Continue to dashboard <ChevronRight className="size-4" />
             </Link>

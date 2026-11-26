@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation'
+import { AccountPage } from '@/components/auth/AccountPage'
 
-export default function LegacyRegisterRedirect() {
-  redirect('/dashboard')
+export default function RegisterPage() {
+  return <AccountPage mode="sign-up" />
 }
