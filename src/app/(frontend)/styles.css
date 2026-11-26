@@ -1,0 +1,151 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: dark;
+  --background: #0b1020;
+  --surface: #111827;
+  --elevated: #172033;
+  --primary: #7c5cfc;
+  --secondary: #38bdf8;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+  --background: #f6f7fb;
+  --surface: #ffffff;
+  --elevated: #eef1f7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    font-family:
+      Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  ::selection {
+    background: rgba(124, 92, 252, 0.35);
+    color: #fff;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  :focus-visible {
+    outline: 2px solid #a78bfa;
+    outline-offset: 3px;
+  }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font:
+    600 14px/1.2 system-ui,
+    sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}
+
+.theme-toggle {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 60;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  background: rgba(17, 24, 39, 0.92);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.24);
+  color: #cbd5e1;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  backdrop-filter: blur(14px);
+  transition:
+    transform 160ms ease,
+    background 160ms ease,
+    color 160ms ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+  background: #172033;
+  color: #fff;
+}
+
+.theme-toggle svg {
+  width: 15px;
+  height: 15px;
+}
+
+html[data-theme='light'] body,
+html[data-theme='light'] [class*='bg-[#0b1020]'],
+html[data-theme='light'] [class*='bg-[#090e1b]'] {
+  background-color: #f6f7fb !important;
+}
+
+html[data-theme='light'] [class*='bg-[#0d1324]'],
+html[data-theme='light'] [class*='bg-[#0d1426]'],
+html[data-theme='light'] [class*='bg-[#111827]'] {
+  background-color: #fff !important;
+}
+
+html[data-theme='light'] [class*='text-slate-100'],
+html[data-theme='light'] [class*='text-slate-200'],
+html[data-theme='light'] [class*='text-slate-300'],
+html[data-theme='light'] [class*='text-white'] {
+  color: #172033 !important;
+}
+
+html[data-theme='light'] [class*='text-slate-400'],
+html[data-theme='light'] [class*='text-slate-500'],
+html[data-theme='light'] [class*='text-slate-600'] {
+  color: #64748b !important;
+}
+
+html[data-theme='light'] [class*='border-white/'],
+html[data-theme='light'] [class*='border-white['],
+html[data-theme='light'] [class*='border-white'] {
+  border-color: rgba(15, 23, 42, 0.11) !important;
+}
+
+html[data-theme='light'] [class*='bg-white/'],
+html[data-theme='light'] [class*='bg-white['] {
+  background-color: rgba(15, 23, 42, 0.035) !important;
+}
+
+html[data-theme='light'] .theme-toggle {
+  border-color: rgba(15, 23, 42, 0.12);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+  color: #334155;
+}
+
+html[data-theme='light'] .theme-toggle:hover {
+  background: #fff;
+  color: #0f172a;
+}
